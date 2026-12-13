@@ -1,0 +1,9 @@
+# App Store pages
+
+Public support and privacy pages for my iPhone apps, linked from their App Store listings.
+Published with GitHub Pages.
+
+## Rolling Cubes
+
+- [Support](rollingcubes/support.md)
+- [Privacy policy](rollingcubes/privacy-policy.md)
