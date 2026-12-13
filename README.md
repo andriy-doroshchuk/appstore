@@ -7,3 +7,8 @@ Published with GitHub Pages.
 
 - [Support](rollingcubes/support.md)
 - [Privacy policy](rollingcubes/privacy-policy.md)
+
+## Bees n Honey
+
+- [Support](beesnhoney/support.md)
+- [Privacy policy](beesnhoney/privacy-policy.md)
