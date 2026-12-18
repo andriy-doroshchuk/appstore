@@ -12,3 +12,8 @@ Published with GitHub Pages.
 
 - [Support](beesnhoney/support.md)
 - [Privacy policy](beesnhoney/privacy-policy.md)
+
+## BurbleFrost
+
+- [Support](burblefrost/support.md)
+- [Privacy policy](burblefrost/privacy-policy.md)
