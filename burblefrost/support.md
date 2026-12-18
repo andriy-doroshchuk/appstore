@@ -67,6 +67,13 @@ stay on each device.
 **What happens if I leave in the middle of a run?** The run is saved. It continues, paused, the
 next time you open the game.
 
+**What does the Full game do?** It removes the lives timer, so every run is free. Everything else
+stays the same: pearls, power-ups and levels play exactly as before. It's a one-time purchase. If
+you reinstall or move to a new iPhone, use Settings > Restore purchases.
+
+**Why does the game suggest a break?** After a long session, a "Time for a break?" card appears
+between runs. You can turn it off under Settings > Break reminder.
+
 **Are there leaderboards?** Yes, in Game Center: your highest level, and your best Endless score
 from runs without boosters or Second Chance. Tap the trophy on the home screen.
 
