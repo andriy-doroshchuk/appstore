@@ -17,3 +17,8 @@ Published with GitHub Pages.
 
 - [Support](burblefrost/support.md)
 - [Privacy policy](burblefrost/privacy-policy.md)
+
+## Tumble Poker
+
+- [Support](tumblepoker/support.md)
+- [Privacy policy](tumblepoker/privacy-policy.md)
