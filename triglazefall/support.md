@@ -38,6 +38,17 @@ more glass, and each extra piece in one match costs more than the one before. A 
 not reach the first piece; **Next at** above the field shows the points you need. Restored glass is
 never taken back. Tap **Windows** on the home screen to see them all.
 
+## Game Center
+
+The **Game Center** button on the home screen opens the leaderboard for the best score in one match, and
+12 achievements. It is optional: the game plays the same without it.
+
+**It says I am not signed in.** Sign in under Game Center in the iPhone's Settings app, then open the
+game again. Your best results are kept on the iPhone and sent after you sign in.
+
+**When do achievements arrive?** After a match, once the glass is restored, or when you return to the home
+screen. If the iPhone was offline, they are sent later.
+
 ## Questions
 
 **What happens if I leave in the middle of a match?** The match is saved. It continues, paused, the
@@ -56,7 +67,7 @@ Motion is on.
 
 **Is there anything to buy?** No. The game is free, with no ads and no purchases.
 
-**Does the app need any permissions?** No. It asks for none, and it plays offline.
+**Does the app need any permissions?** No. It asks for none, and it plays offline. Only Game Center needs a connection.
 
 **Which iPhones does it run on?** Any with iOS 17 or later.
 
