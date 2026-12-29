@@ -22,3 +22,8 @@ Published with GitHub Pages.
 
 - [Support](tumblepoker/support.md)
 - [Privacy policy](tumblepoker/privacy-policy.md)
+
+## Triglaze Fall
+
+- [Support](triglazefall/support.md)
+- [Privacy policy](triglazefall/privacy-policy.md)
