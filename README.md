@@ -27,3 +27,8 @@ Published with GitHub Pages.
 
 - [Support](triglazefall/support.md)
 - [Privacy policy](triglazefall/privacy-policy.md)
+
+## Trouble in the Puddle
+
+- [Support](troubleinthepuddle/support.md)
+- [Privacy policy](troubleinthepuddle/privacy-policy.md)
