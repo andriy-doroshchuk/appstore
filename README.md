@@ -1,6 +1,6 @@
 # App Store pages
 
-Public support and privacy pages for my iPhone apps, linked from their App Store listings.
+Public support and privacy pages for my iPhone and iPad apps, linked from their App Store listings.
 Published with GitHub Pages.
 
 ## Rolling Cubes
